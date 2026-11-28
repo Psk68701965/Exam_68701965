@@ -33,14 +33,15 @@ export default {
   methods: {
     async login() {
       try {
-        const res = await axios.post("http://localhost/MK_SHOP/php_api/login.php", {
+        const res = await axios.post("http://localhost/Exam_68701965/php_api/login.php", {
           username: this.username,
           password: this.password,
         });
 
         if (res.data.success) {
           localStorage.setItem("adminLogin", "true");
-          this.$router.push("/show_orders");
+          localStorage.setItem("username", res.data.user.username);
+          this.$router.push("/product_edit");
         } else {
           this.error = res.data.message;
         }

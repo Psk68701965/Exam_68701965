@@ -13,36 +13,10 @@ const routes = [
     component: () => import("../views/product_edit.vue"),
     meta: { requiresAuth: true },
   },
-  
-   
-  {
-    path: "/orders",
-    name: "OrderList",
-    component: () => import("../views/OrderList.vue"),
-    meta: { requiresAuth: true },
-  },
-  {
-    path: "/show_orders",
-    name: "show_orders",
-    component: () => import("../views/Show_Order.vue"),
-    meta: { requiresAuth: true },
-  },
   {
     path: "/login",
     name: "login",
     component: () => import("../views/login.vue"),
-  },
-  {
-    path: "/report",
-    name: "ReportChart",
-    component: () => import("../views/ReportChart.vue"),
-    meta: { requiresAuth: true },
-  },
-  {
-    path: "/categorys",
-    name: "Categorys",
-    component: () => import("../views/categorys.vue"),
-    meta: { requiresAuth: true },
   },
 ];
 

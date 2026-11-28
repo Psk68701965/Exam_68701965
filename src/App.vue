@@ -1,7 +1,7 @@
 <template>
   <nav class="navbar navbar-expand-lg" style="background-color: #86bfe7ff;">
     <div class="container">
-      <a class="navbar-brand fw-bold text-white" href="/">MK Shop</a>
+      <a class="navbar-brand fw-bold text-white" href="/">final965</a>
       <button
         class="navbar-toggler"
         type="button"
@@ -20,21 +20,8 @@
           <!-- แสดงเฉพาะเมื่อเข้าสู่ระบบแล้ว -->
           <template v-if="isLoggedIn">  
             <li class="nav-item">
-              <router-link class="nav-link" to="/orders">Orders</router-link>
+              <router-link class="nav-link" to="/product_edit">พนักงาน</router-link>
             </li>
-
-            <li class="nav-item">
-              <router-link class="nav-link" to="/show_orders">Orders Detail</router-link>
-            </li>
-              <li class="nav-item">
-              <router-link class="nav-link" to="/product_edit">Add Product</router-link>
-            </li>
-            <li class="nav-item">
-              <router-link class="nav-link" to="/categorys">Categorys</router-link>
-            </li>
-            <li class="nav-item">
-  <a class="nav-link" href="/report">Report</a>
-</li>
             <li class="nav-item">
               <a class="nav-link text-danger" href="#" @click="logout">Logout</a>
             </li>
@@ -43,7 +30,7 @@
           <!-- แสดงเฉพาะเมื่อยังไม่ได้เข้าสู่ระบบ -->
           <template v-else>
             <li class="nav-item">
-              <router-link class="nav-link" to="/">Menu</router-link>
+              <router-link class="nav-link" to="/">Product</router-link>
             </li>
             <li class="nav-item">
               <router-link class="nav-link" to="/login">Login</router-link>
